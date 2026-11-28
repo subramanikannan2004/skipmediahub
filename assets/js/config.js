@@ -77,7 +77,6 @@ window.SITE = {
       featured: true,
       hero: true,
     },
-    {"id": "gopalan-talking-head-2", "title": "Vijayagopal — Expert Talk", "client": "Vijayagopal (Gopalan)", "categories": ["talking-head"], "type": "file", "src": "assets/videos/gopalan-talking-head-2.mp4", "poster": "assets/img/posters/gopalan-talking-head-2.jpg", "ratio": "9:16", "duration": "1:21", "tags": ["Talking head", "Captions", "Motion titles"], "featured": true},
     {"id": "leymoon-3am", "title": "3 AM Cravings Reel", "client": "Leymoon", "categories": ["food", "beat"], "type": "file", "src": "assets/videos/leymoon-3am.mp4", "poster": "assets/img/posters/leymoon-3am.jpg", "ratio": "9:16", "duration": "0:33", "tags": ["Food reel", "Beat sync"], "featured": true},
     {
       id: "power-tools-promo",
@@ -151,7 +150,7 @@ window.SITE = {
     {"id": "mv-farm", "title": "Farm Story", "client": "Mr Vivasaya Tamilan", "categories": ["agri", "storytelling"], "type": "file", "src": "assets/videos/mv-farm.mp4", "poster": "assets/img/posters/mv-farm.jpg", "ratio": "9:16", "duration": "0:36", "tags": ["Agri content"], "featured": false},
     {"id": "coconut-water", "title": "Coconut Water Story", "client": "Mr Vivasaya Tamilan", "categories": ["agri", "storytelling"], "type": "file", "src": "assets/videos/coconut-water.mp4", "poster": "assets/img/posters/coconut-water.jpg", "ratio": "9:16", "duration": "1:08", "tags": ["Documentary style"], "featured": false},
     {"id": "sugarcane-field", "title": "Sugarcane Farmer Reel", "client": "Mr Vivasaya Tamilan", "categories": ["agri"], "type": "file", "src": "assets/videos/sugarcane-field.mp4", "poster": "assets/img/posters/sugarcane-field.jpg", "ratio": "9:16", "duration": "0:51", "tags": ["Agri content"], "featured": false},
-    {"id": "kangeyan-kavuni", "title": "Karupu Kavuni Product Film", "client": "Kangeyan Nature's Bounty", "categories": ["agri", "retail"], "type": "file", "src": "assets/videos/kangeyan-kavuni.mp4", "poster": "assets/img/posters/kangeyan-kavuni.jpg", "ratio": "9:16", "duration": "2:23", "tags": ["Product film"], "featured": true},
+    {"id": "kangeyan-brand-talk", "title": "Kangeyan — Brand Talk with Product Reveal", "client": "Kangeyan Nature's Bounty", "categories": ["talking-head", "agri"], "type": "file", "src": "assets/videos/kangeyan-brand-talk.mp4", "poster": "assets/img/posters/kangeyan-brand-talk.jpg", "ratio": "9:16", "duration": "0:31", "tags": ["Talking head", "Product pop-ups", "Motion graphics"], "featured": true},
     {"id": "malar-solar-ai", "title": "Malar Energies AI Solar Ad", "client": "Malar Energies", "categories": ["ai"], "type": "file", "src": "assets/videos/malar-solar-ai.mp4", "poster": "assets/img/posters/malar-solar-ai.jpg", "ratio": "9:16", "duration": "0:48", "tags": ["AI ad"], "featured": true},
     {"id": "anime-velsiuuuu", "title": "Anime Power-up Edit", "client": "", "categories": ["ai", "events"], "type": "file", "src": "assets/videos/anime-velsiuuuu.mp4", "poster": "assets/img/posters/anime-velsiuuuu.jpg", "ratio": "9:16", "duration": "0:15", "tags": ["AI VFX"], "featured": false},
     {"id": "assuvar-quality", "title": "Assuvar — Quality Engineering", "client": "Assuvar", "categories": ["corporate", "motion"], "type": "file", "src": "assets/videos/assuvar-quality.mp4", "poster": "assets/img/posters/assuvar-quality.jpg", "ratio": "16:9", "duration": "0:44", "tags": ["Motion graphics"], "featured": false},
@@ -176,8 +175,8 @@ window.SITE = {
      The FIRST one sits in the centre when the page opens.               */
   showcase: [
     "day-1-story", "gopal-construction", "leymoon-cafe", "cpk-house",
-    "anime-velsiuuuu", "gopalan-talking-head-2", "leymoon-3am", "darling-appliances",
-    "solai-vibezz", "power-tools-promo", "kangeyan-kavuni", 
+    "anime-velsiuuuu", "leymoon-3am", "darling-appliances",
+    "solai-vibezz", "power-tools-promo", "kangeyan-brand-talk", 
   ],
 
   /* ---------------------------------------------------------------- STATS

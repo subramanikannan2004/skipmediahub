@@ -910,6 +910,62 @@
     addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
   }
 
+  /* ============================================ TEXT ANIMATIONS (SaaS) */
+  function initRotator() {
+    $$("[data-rotate]").forEach((box) => {
+      const words = $$(".rot-word", box);
+      if (!words.length) return;
+      let i = 0;
+      const size = () => { box.style.width = `${words[i].offsetWidth}px`; };
+      words[0].classList.add("on");
+      requestAnimationFrame(size);
+      addEventListener("resize", size);
+      if (reduced) return;
+      setInterval(() => {
+        const prev = words[i];
+        prev.classList.remove("on"); prev.classList.add("out");
+        setTimeout(() => prev.classList.remove("out"), 700);
+        i = (i + 1) % words.length;
+        words[i].classList.add("on");
+        size();
+      }, 2200);
+    });
+  }
+
+  function initSplitHeadings() {
+    if (reduced) return;
+    $$(".section-head .h2, .about .h2, .faq-wrap .h2, .hscroll-head .h2, .cta-band .h2, .work-hero .display").forEach((h) => {
+      if (h.dataset.split) return;
+      h.dataset.split = "1";
+      let k = 0;
+      const wrap = (node) => {
+        const m = document.createElement("span");
+        m.className = "sw";
+        const inner = document.createElement("span");
+        inner.style.setProperty("--i", k++);
+        inner.appendChild(node);
+        m.appendChild(inner);
+        return m;
+      };
+      [...h.childNodes].forEach((n) => {
+        if (n.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach((w) => {
+            if (!w) return;
+            if (/^\s+$/.test(w)) frag.appendChild(document.createTextNode(" "));
+            else frag.appendChild(wrap(document.createTextNode(w)));
+          });
+          h.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && n.tagName !== "BR") {
+          h.replaceChild(wrap(n.cloneNode(true)), n);
+        }
+      });
+      h.classList.add("split");
+      const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { h.classList.add("in"); io.disconnect(); } }, { threshold: 0.3 });
+      io.observe(h);
+    });
+  }
+
   /* --------------------------------------------------------------- boot */
   initHome();
   initWork();
@@ -925,4 +981,6 @@
   initTilt();
   initWhatsApp();
   initProgress();
+  initRotator();
+  initSplitHeadings();
 })();
