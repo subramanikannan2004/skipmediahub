@@ -136,6 +136,11 @@ window.SITE = {
       featured: false,
     },
 
+    {"id": "kangeyan-portal", "title": "Kangeyan — AI Portal Talk", "client": "Kangeyan Nature's Bounty", "categories": ["ai", "talking-head", "agri"], "type": "file", "src": "assets/videos/kangeyan-portal.mp4", "poster": "assets/img/posters/kangeyan-portal.jpg", "ratio": "9:16", "duration": "0:50", "tags": ["AI portal effect", "Talking head", "Agri brand"], "featured": true},
+    {"id": "urbandos-launch", "title": "UrbanDos — AI T-shirt Launch", "client": "UrbanDos", "categories": ["ai"], "type": "file", "src": "assets/videos/urbandos-launch.mp4", "poster": "assets/img/posters/urbandos-launch.jpg", "ratio": "9:16", "duration": "0:17", "tags": ["AI model", "Product launch", "Fashion"], "featured": true},
+    {"id": "urbandos-live", "title": "UrbanDos — “The Wait Is Over” Teaser", "client": "UrbanDos", "categories": ["ai", "motion"], "type": "file", "src": "assets/videos/urbandos-live.mp4", "poster": "assets/img/posters/urbandos-live.jpg", "ratio": "9:16", "duration": "0:11", "tags": ["AI", "Kinetic type", "Brand teaser"], "featured": false},
+    {"id": "malar-ai-presenter", "title": "Malar Energies — AI Presenter Ad", "client": "Malar Energies", "categories": ["ai"], "type": "file", "src": "assets/videos/malar-ai-presenter.mp4", "poster": "assets/img/posters/malar-ai-presenter.jpg", "ratio": "9:16", "duration": "0:40", "tags": ["AI presenter", "Solar", "Lead gen ad"], "featured": true},
+    {"id": "malar-ai-story", "title": "Malar Energies — AI Solar Story", "client": "Malar Energies", "categories": ["ai", "storytelling"], "type": "file", "src": "assets/videos/malar-ai-story.mp4", "poster": "assets/img/posters/malar-ai-story.jpg", "ratio": "9:16", "duration": "0:44", "tags": ["AI presenter", "Storytelling", "Solar"], "featured": false},
     {"id": "leymoon-cafe", "title": "Leymoon Café Reel", "client": "Leymoon", "categories": ["food", "beat"], "type": "file", "src": "assets/videos/leymoon-cafe.mp4", "poster": "assets/img/posters/leymoon-cafe.jpg", "ratio": "9:16", "duration": "0:26", "tags": ["Food reel", "Color grade"], "featured": true},
     {"id": "fresh-fish", "title": "Fresh Fish Promo", "client": "Leymoon", "categories": ["food", "beat"], "type": "file", "src": "assets/videos/fresh-fish.mp4", "poster": "assets/img/posters/fresh-fish.jpg", "ratio": "9:16", "duration": "0:26", "tags": ["Food promo", "4K"], "featured": false},
     {"id": "leymoon-biriyani-offer", "title": "Biriyani Offer Ad", "client": "Leymoon", "categories": ["food"], "type": "file", "src": "assets/videos/leymoon-biriyani-offer.mp4", "poster": "assets/img/posters/leymoon-biriyani-offer.jpg", "ratio": "9:16", "duration": "0:02", "tags": ["Offer ad", "Text animation"], "featured": false},
@@ -152,12 +157,11 @@ window.SITE = {
     {"id": "sugarcane-field", "title": "Sugarcane Farmer Reel", "client": "Mr Vivasaya Tamilan", "categories": ["agri"], "type": "file", "src": "assets/videos/sugarcane-field.mp4", "poster": "assets/img/posters/sugarcane-field.jpg", "ratio": "9:16", "duration": "0:51", "tags": ["Agri content"], "featured": false},
     {"id": "kangeyan-brand-talk", "title": "Kangeyan — Brand Talk with Product Reveal", "client": "Kangeyan Nature's Bounty", "categories": ["talking-head", "agri"], "type": "file", "src": "assets/videos/kangeyan-brand-talk.mp4", "poster": "assets/img/posters/kangeyan-brand-talk.jpg", "ratio": "9:16", "duration": "0:31", "tags": ["Talking head", "Product pop-ups", "Motion graphics"], "featured": true},
     {"id": "malar-solar-ai", "title": "Malar Energies AI Solar Ad", "client": "Malar Energies", "categories": ["ai"], "type": "file", "src": "assets/videos/malar-solar-ai.mp4", "poster": "assets/img/posters/malar-solar-ai.jpg", "ratio": "9:16", "duration": "0:48", "tags": ["AI ad"], "featured": true},
-    {"id": "anime-velsiuuuu", "title": "Anime Power-up Edit", "client": "", "categories": ["ai", "events"], "type": "file", "src": "assets/videos/anime-velsiuuuu.mp4", "poster": "assets/img/posters/anime-velsiuuuu.jpg", "ratio": "9:16", "duration": "0:15", "tags": ["AI VFX"], "featured": false},
     {"id": "assuvar-quality", "title": "Assuvar — Quality Engineering", "client": "Assuvar", "categories": ["corporate", "motion"], "type": "file", "src": "assets/videos/assuvar-quality.mp4", "poster": "assets/img/posters/assuvar-quality.jpg", "ratio": "16:9", "duration": "0:44", "tags": ["Motion graphics"], "featured": false},
     {"id": "assuvar-projects", "title": "Assuvar — 30+ Projects", "client": "Assuvar", "categories": ["corporate", "motion"], "type": "file", "src": "assets/videos/assuvar-projects.mp4", "poster": "assets/img/posters/assuvar-projects.jpg", "ratio": "16:9", "duration": "0:19", "tags": ["UI animation"], "featured": false},
     {"id": "thats-a-roar", "title": "That's a Roar — Event Film", "client": "", "categories": ["events", "beat"], "type": "file", "src": "assets/videos/thats-a-roar.mp4", "poster": "assets/img/posters/thats-a-roar.jpg", "ratio": "16:9", "duration": "0:56", "tags": ["Event", "16:9"], "featured": false},
     {"id": "solai-vibezz", "title": "Solai Vibezz Music Reel", "client": "Solai Vibezz", "categories": ["events", "beat"], "type": "file", "src": "assets/videos/solai-vibezz.mp4", "poster": "assets/img/posters/solai-vibezz.jpg", "ratio": "9:16", "duration": "1:03", "tags": ["Music", "Lifestyle"], "featured": true},
-    {"id": "ud-streetwear", "title": "Streetwear Drop", "client": "UD", "categories": ["events", "retail", "beat"], "type": "file", "src": "assets/videos/ud-streetwear.mp4", "poster": "assets/img/posters/ud-streetwear.jpg", "ratio": "9:16", "duration": "0:20", "tags": ["Fashion"], "featured": false},
+    {"id": "ud-streetwear", "title": "UrbanDos — AI T-shirt Showcase", "client": "UrbanDos", "categories": ["ai", "events"], "type": "file", "src": "assets/videos/ud-streetwear.mp4", "poster": "assets/img/posters/ud-streetwear.jpg", "ratio": "9:16", "duration": "0:19", "tags": ["AI model", "T-shirt promo", "Fashion"], "featured": true},
     {"id": "cafe-bts", "title": "Café Opening BTS", "client": "Leymoon", "categories": ["events"], "type": "file", "src": "assets/videos/cafe-bts.mp4", "poster": "assets/img/posters/cafe-bts.jpg", "ratio": "9:16", "duration": "0:37", "tags": ["BTS"], "featured": false},
 
     /* ✏️ EXAMPLES — copy one, remove the  //  and fill it in:
@@ -175,7 +179,7 @@ window.SITE = {
      The FIRST one sits in the centre when the page opens.               */
   showcase: [
     "day-1-story", "gopal-construction", "leymoon-cafe", "cpk-house",
-    "anime-velsiuuuu", "leymoon-3am", "darling-appliances",
+    "urbandos-launch", "kangeyan-portal", "leymoon-3am", "darling-appliances",
     "solai-vibezz", "power-tools-promo", "kangeyan-brand-talk", 
   ],
 
