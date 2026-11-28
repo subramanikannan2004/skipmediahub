@@ -1,0 +1,4 @@
+.netlify/
+.claude/
+*.zip
+*.pdf
